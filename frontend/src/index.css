@@ -1,0 +1,19 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #080B10; --surface: #0E1219; --surface2: #141B24;
+  --border: #1C2535; --border2: #243044;
+  --text: #E8EDF5; --text2: #8A97AB; --text3: #4A5568;
+  --accent: #00C2FF; --accent2: #0098CC;
+  --green: #00D68F; --yellow: #FFB830; --red: #FF4D6D; --purple: #A78BFA;
+  --font: 'Bricolage Grotesque', sans-serif; --mono: 'DM Mono', monospace;
+  --radius: 12px; --radius-lg: 18px;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font-family: var(--font); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+button { cursor: pointer; font-family: var(--font); }
+a { text-decoration: none; color: inherit; }
+input, textarea { font-family: var(--font); }
+@keyframes spin { to { transform: rotate(360deg); } }
